@@ -15,7 +15,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # -------- Stage 2: backend runtime --------
-FROM python:3.11-slim AS runtime
+FROM python:3.15-slim AS runtime
 
 # System deps for scipy / torch
 RUN apt-get update \
